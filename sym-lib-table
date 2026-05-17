@@ -1,0 +1,8 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "ESP32-C3-MINI-1-N4")(type "KiCad")(uri "${KIPRJMOD}/library/ESP32-C3-MINI-1-N4.kicad_sym")(options "")(descr ""))
+  (lib (name "WS2813B-V5")(type "KiCad")(uri "${KIPRJMOD}/library/WS2813B-V5.kicad_sym")(options "")(descr ""))
+  (lib (name "TYPE-C-31-M-12")(type "KiCad")(uri "${KIPRJMOD}/library/TYPE-C-31-M-12.kicad_sym")(options "")(descr ""))
+  (lib (name "LESD5D5.0CT1G")(type "KiCad")(uri "${KIPRJMOD}/library/LESD5D5.0CT1G.kicad_sym")(options "")(descr ""))
+  (lib (name "TS-1187A-B-A-B")(type "KiCad")(uri "${KIPRJMOD}/library/TS-1187A-B-A-B.kicad_sym")(options "")(descr ""))
+)

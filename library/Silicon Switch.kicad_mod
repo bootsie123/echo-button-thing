@@ -1,0 +1,162 @@
+(footprint "Silicon Switch"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -8.707107 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "9d6bae0b-8652-4638-ba5d-32dadf8758b5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Silicon Switch"
+		(at 0 -7.207107 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "17467ad9-a4dc-4f0a-abc0-b0a196f30e88")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 -8.207107 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e147b72e-0800-4693-abb0-9742b51e47c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 -8.207107 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "333b09ed-b791-483a-b30e-0b2cada9e6d1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 -8.207107 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "049b92cc-a365-42d7-8046-de2980261fa6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0 -4.031129)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "c6b1b23a-a088-43dc-8bdf-afcb5a24cfc9")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -5.707107 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "be23119d-80ca-48a2-a004-22e3cdc0127c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd custom
+		(at -4 0 90)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_line
+				(start 0 0)
+				(end 0 3.056667)
+				(width 0.5)
+			)
+			(gr_arc
+				(start 0 2)
+				(mid 1.84776 3.234633)
+				(end 1.414214 5.414214)
+				(width 0.5)
+			)
+			(gr_arc
+				(start -0.943333 4)
+				(mid -0.667037 3.332963)
+				(end 0 3.056667)
+				(width 0.5)
+			)
+			(gr_arc
+				(start -1.341641 6.683282)
+				(mid -2.919748 3.310741)
+				(end 0 1)
+				(width 0.5)
+			)
+		)
+		(uuid "20712081-0106-47a2-a413-c40f26ba7af8")
+	)
+	(pad "2" smd custom
+		(at 4 0 90)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_line
+				(start 0 0)
+				(end 0 -3)
+				(width 0.5)
+			)
+			(gr_arc
+				(start 1.114172 -6.78543)
+				(mid 2.945868 -3.432677)
+				(end 0 -1)
+				(width 0.5)
+			)
+			(gr_arc
+				(start 1 -4)
+				(mid 0.707107 -3.292893)
+				(end 0 -3)
+				(width 0.5)
+			)
+			(gr_arc
+				(start 0 -2)
+				(mid -1.914185 -3.420431)
+				(end -1.1094 -5.664101)
+				(width 0.5)
+			)
+		)
+		(uuid "765010ec-8a69-4e35-be3e-6e5470bab5fb")
+	)
+)
